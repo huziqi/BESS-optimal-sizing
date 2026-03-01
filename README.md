@@ -2,7 +2,7 @@
 
 ## Project Introduction
 
-**PV-Battery Optimizer** is a capacity decision-making tool for battery energy storage systems (BESS) based on the Gurobi optimizer. The software calculates the optimal BESS capacity configuration based on building net load profiles, battery parameters, economic indicators and time-of-use (ToU) electricity prices to minimize the total system cost.
+This is a capacity decision-making tool for battery energy storage systems (BESS) based on the Gurobi optimizer. The software calculates the optimal BESS capacity configuration based on building net load profiles, battery parameters, economic indicators and time-of-use (ToU) electricity prices to minimize the total system cost.
 
 The software supports two modes of operation:
 - **Script Mode**: For batch optimization and customized analysis via Python scripts.
